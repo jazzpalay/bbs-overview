@@ -87,7 +87,7 @@ RDS（MySQL）
 * Frontend
   https://github.com/jazzpalay/bbs-frontend
 
-* Backend
+* Backend  
   https://github.com/jazzpalay/bbs-backend
 
 ---
